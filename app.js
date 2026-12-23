@@ -325,12 +325,12 @@ const projects={
   },
   "content": {
     "title": "原创内容与品牌合作",
-    "subtitle": "以原创内容验证表达，以付费合作完成需求对接与脚本交付。",
+    "subtitle": "以原创内容验证表达，以商业项目完成需求对接与脚本交付。",
     "tags": [
       "选题策划",
       "脚本与演示",
       "原创内容",
-      "品牌付费合作"
+      "商业项目 · 品牌视频"
     ],
     "columns": [
       [
@@ -343,13 +343,13 @@ const projects={
       ],
       [
         "已有结果",
-        "账号单篇内容最高200万浏览；游戏知识系列单篇最高1,879赞；品牌脚本一次通过审核。"
+        "账号单篇内容最高近200万播放；游戏知识系列单篇最高1,879赞；品牌视频脚本已通过审核。"
       ]
     ],
     "heading": "用问题组织内容，用操作承接产品功能",
     "body": "知识系列按现象、原因和具体改法组织讲解。品牌合作针对硬广表达的顾虑，以实际使用分享组织叙述，将功能介绍融入工具演示，完成脚本定稿并承担视频制作。",
     "gallery": [],
-    "extra": "<section class=\"case-results\"><h3>已有成果与可查看材料</h3><ul><li>账号内容最高200万浏览，游戏制作知识系列最高1,879赞。</li><li>付费合作脚本一次通过品牌审核。</li><li>工具实操视频覆盖选题、脚本、演示与视频制作职责。</li></ul></section>",
+    "extra": "<section class=\"case-results\"><h3>已有成果与可查看材料</h3><ul><li>账号单篇内容最高近200万播放，游戏制作知识系列最高1,879赞。</li><li>品牌视频脚本已通过品牌审核。</li><li>工具实操视频覆盖选题、脚本、演示与视频制作职责。</li></ul></section>",
     "links": [
       [
         "访问小红书主页",
@@ -360,7 +360,7 @@ const projects={
         "planning-portfolio.html#core-business"
       ]
     ],
-    "note": "浏览与点赞采用不同统计口径；数字为内容的阶段记录。"
+    "note": "播放与点赞采用不同统计口径；数字为内容的阶段记录。"
   }
 };
 const dialog=document.querySelector('#project-dialog');const content=document.querySelector('#dialog-content');let scrollTop=0;
@@ -374,5 +374,5 @@ document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{
 const chapters=[['湖 · 等','还没成形的路，被走过足够多次，就成了真的路。让玩家在带路的过程中，自然理解规则。','ch1_lake.webp','长明湖章节的青绿色场景'],['月之宫 · 反复想','把整座宫殿旋转90°，墙面成为地面。让“反复想”的情绪成为玩家操作的空间规则。','everlight-selected-palace.webp','长明月之宫章节：紫色拱廊与旋转空间'],['沙海 · 不停下来','人群一遍遍踩过沙丘，露出下面的旧石路。让群体协作既是机制，也是这一章的温暖来源。','ch3_desert.webp','长明沙海章节的金色建筑与沙丘'],['花园 · 放下了','花圃按规则开谢，台阶随着节奏变化。打破熟悉的点灯循环，让玩家意识到：有人已经学会放下。','ch4_garden.webp','长明花园章节的粉色拱桥和青绿尖塔'],['星海 · 找替代品','灯人走过的黑暗留下光，逐渐连成星座。一个人点不亮大灯，玩家第一次必须等待大家。','everlight-selected-cover.webp','长明星海章节的深蓝色夜景与高塔'],['云海 · 不承认','十六个灯人一起走向山顶。把最终松手的时机交给玩家，让告别成为亲自完成的动作。','ch6_cloud.webp','长明云海章节的紫色霞光与宫殿']];
 document.querySelectorAll('.chapter-tab').forEach(b=>b.addEventListener('click',()=>{const c=chapters[+b.dataset.chapter];document.querySelectorAll('.chapter-tab').forEach(t=>{t.classList.toggle('selected',t===b);t.setAttribute('aria-pressed',String(t===b))});document.querySelector('#chapter-name').textContent=c[0];document.querySelector('#chapter-desc').textContent=c[1];const im=document.querySelector('#chapter-image');im.src='assets/'+c[2];im.alt=c[3]}));
 let toastTimer;function toast(s){const t=document.querySelector('#toast');t.textContent=s;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3000)}
-document.querySelector('#copy-wechat').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('yang18630478367');toast('微信号已复制：yang18630478367')}catch{toast('微信号：yang18630478367')}});
+document.querySelector('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('y18630478367@qq.com');toast('邮箱已复制：y18630478367@qq.com')}catch{toast('邮箱：y18630478367@qq.com')}});
 if(location.hash.startsWith('#project-'))renderProject(location.hash.slice(9));
